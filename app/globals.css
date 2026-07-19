@@ -1,0 +1,140 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Creepster&family=Metal+Mania&display=swap');
+
+@layer base {
+  :root {
+    --background: 0 0% 5%;
+    --foreground: 0 0% 90%;
+    --card: 0 0% 8%;
+    --card-foreground: 0 0% 90%;
+    --popover: 0 0% 8%;
+    --popover-foreground: 0 0% 90%;
+    --primary: 120 100% 55%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 0 80% 30%;
+    --secondary-foreground: 0 0% 95%;
+    --muted: 0 0% 12%;
+    --muted-foreground: 0 0% 55%;
+    --accent: 120 100% 40%;
+    --accent-foreground: 0 0% 0%;
+    --destructive: 0 85% 45%;
+    --destructive-foreground: 0 0% 95%;
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 120 100% 55%;
+    --radius: 0.625rem;
+    --duration-fast: 150ms;
+    --duration-normal: 250ms;
+    --duration-slow: 350ms;
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.5);
+    --shadow-md: 0 4px 12px rgba(0,0,0,0.6);
+    --shadow-lg: 0 8px 30px rgba(0,0,0,0.7);
+    --chart-1: 120 100% 55%;
+    --chart-2: 0 80% 40%;
+    --chart-3: 45 90% 50%;
+    --chart-4: 200 80% 50%;
+    --chart-5: 280 70% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+[data-hydration-error] { display: none !important; }
+
+.font-horror {
+  font-family: 'Creepster', cursive;
+}
+
+.font-metal {
+  font-family: 'Metal Mania', cursive;
+}
+
+/* Neon glow effect */
+.neon-green {
+  text-shadow: 0 0 7px #39ff14, 0 0 10px #39ff14, 0 0 21px #39ff14, 0 0 42px #0fa, 0 0 82px #0fa;
+}
+
+.neon-red {
+  text-shadow: 0 0 7px #ff0040, 0 0 10px #ff0040, 0 0 21px #ff0040;
+}
+
+/* Fog animation */
+@keyframes fogMove {
+  0% { transform: translateX(-10%) translateY(0); }
+  50% { transform: translateX(10%) translateY(-5%); }
+  100% { transform: translateX(-10%) translateY(0); }
+}
+
+.fog-layer {
+  animation: fogMove 20s ease-in-out infinite;
+}
+
+.fog-layer-2 {
+  animation: fogMove 15s ease-in-out infinite reverse;
+}
+
+/* Pulse glow */
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 5px rgba(57, 255, 20, 0.3); }
+  50% { box-shadow: 0 0 20px rgba(57, 255, 20, 0.6), 0 0 40px rgba(57, 255, 20, 0.2); }
+}
+
+.pulse-glow {
+  animation: pulseGlow 2s ease-in-out infinite;
+}
+
+/* Flicker */
+@keyframes flicker {
+  0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% { opacity: 1; }
+  20%, 24%, 55% { opacity: 0.4; }
+}
+
+.flicker {
+  animation: flicker 3s linear infinite;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0d0d;
+}
+::-webkit-scrollbar-thumb {
+  background: #39ff14;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2bcc10;
+}
+
+/* Step completed animation */
+@keyframes checkmark {
+  0% { transform: scale(0); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+.check-animate {
+  animation: checkmark 0.3s ease-out;
+}
+
+/* Blood drip */
+@keyframes bloodDrip {
+  0% { height: 0; }
+  100% { height: 100%; }
+}
+
+.blood-drip {
+  animation: bloodDrip 2s ease-in forwards;
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <rect width="256" height="256" fill="#000000"/>
+  <path d="M128 40c-35 0-60 25-60 55 0 20 10 35 15 45-8 5-15 12-15 25 0 15 10 25 20 25h80c10 0 20-10 20-25 0-13-7-20-15-25 5-10 15-25 15-45 0-30-25-55-60-55z" fill="#1a1a1a"/>
+  <ellipse cx="95" cy="100" rx="18" ry="22" fill="#39FF14"/>
+  <ellipse cx="161" cy="100" rx="18" ry="22" fill="#39FF14"/>
+  <ellipse cx="95" cy="100" rx="10" ry="14" fill="#000000"/>
+  <ellipse cx="161" cy="100" rx="10" ry="14" fill="#000000"/>
+  <path d="M95 100c0-8 4-14 10-14s10 6 10 14-4 14-10 14-10-6-10-14z" fill="#39FF14" opacity="0.6"/>
+  <path d="M151 100c0-8 4-14 10-14s10 6 10 14-4 14-10 14-10-6-10-14z" fill="#39FF14" opacity="0.6"/>
+  <rect x="115" y="125" width="8" height="15" rx="2" fill="#1a1a1a"/>
+  <rect x="133" y="125" width="8" height="15" rx="2" fill="#1a1a1a"/>
+  <path d="M100 160h56c0 15-12 25-28 25s-28-10-28-25z" fill="#1a1a1a"/>
+  <rect x="105" y="165" width="10" height="12" fill="#000000"/>
+  <rect x="120" y="165" width="10" height="12" fill="#000000"/>
+  <rect x="135" y="165" width="10" height="12" fill="#000000"/>
+</svg>
